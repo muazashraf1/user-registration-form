@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration Form </title>
+</head>
+<body>
+    <h2>Register for an Account</h2>
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+            
+            <label>Name:</label>
+            <input required type="text">
+
+            <label>Email:</label>
+            <input type="email">
+
+            <label>Password:</label>
+            <input type="password">
+
+            <label>Confirm Passsword:</label>
+            <input type="password">
+
+            <br>
+            <br>
+
+            <p>Gender:</p>
+
+            <input id="male" name="gender" checked type="radio">
+            <label for="male">Male</label>
+
+            <input id="female" name="gender" type="radio">
+            <label for="female">Female</label>
+
+            <input id="other" name="gender" type="radio">
+            <label for="other">Other</label>
+
+            <label>Country</label>
+            <select>
+                <option>USA</option>
+                <option>INDIA</option>
+                <option>PAKISTAN</option>
+                <option>JAPAN</option>
+                <option>ENGLAND</option>
+            </select>
+            
+            <label>About Yourself:<textarea rows="4" cols="40"></textarea> </label>
+            
+        </fieldset>
+
+        <input id="terms" type="checkbox">
+        <label for="terms">I am agreed to terms and conditions</label>
+        
+            
+            <br>
+            <br>
+            <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+    
+</body>
+</html>
